@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import * as React from "react"
 import * as TabsPrimitive from "@radix-ui/react-tabs"
@@ -52,7 +52,9 @@ function TabsTrigger({
       data-slot="tabs-trigger"
       className={cn(
         "inline-flex h-[calc(100%-1px)] flex-1 items-center justify-center gap-1.5 py-1 font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-1 focus-visible:outline-ring disabled:pointer-events-none disabled:opacity-50 dark:text-muted-foreground dark:data-[state=active]:text-foreground [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+        // Default variant styles
         "[[data-variant=default]_&]:rounded-md [[data-variant=default]_&]:border [[data-variant=default]_&]:border-transparent [[data-variant=default]_&]:px-2 [[data-variant=default]_&]:text-sm [[data-variant=default]_&]:data-[state=active]:bg-background [[data-variant=default]_&]:data-[state=active]:shadow-sm [[data-variant=default]_&]:dark:data-[state=active]:border-input [[data-variant=default]_&]:dark:data-[state=active]:bg-input/30",
+        // Underline variant styles (exact shadcn/ui style)
         "[[data-variant=underline]_&]:rounded-none [[data-variant=underline]_&]:border-0 [[data-variant=underline]_&]:border-b-2 [[data-variant=underline]_&]:border-transparent [[data-variant=underline]_&]:bg-transparent [[data-variant=underline]_&]:px-0 [[data-variant=underline]_&]:pb-3 [[data-variant=underline]_&]:text-base [[data-variant=underline]_&]:text-muted-foreground [[data-variant=underline]_&]:hover:text-primary [[data-variant=underline]_&]:data-[state=active]:border-primary [[data-variant=underline]_&]:data-[state=active]:bg-transparent [[data-variant=underline]_&]:data-[state=active]:text-foreground [[data-variant=underline]_&]:data-[state=active]:shadow-none [[data-variant=underline]_&]:dark:data-[state=active]:border-primary [[data-variant=underline]_&]:dark:data-[state=active]:bg-transparent",
         className
       )}
