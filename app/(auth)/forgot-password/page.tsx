@@ -29,11 +29,7 @@ export default function ForgotPasswordPage() {
         </div>
       </div>
 
-      <form
-        onSubmit={(event) => {
-          event.preventDefault()
-        }}
-      >
+      <form>
         <FieldGroup>
           <Field>
             <FieldLabel htmlFor="auth-reset-email">
